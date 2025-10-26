@@ -1,0 +1,43 @@
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\obj\Debug\Parqueo Feliz.csproj.AssemblyReference.cache
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\obj\Debug\Parqueo_Feliz.Form1.resources
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\obj\Debug\Parqueo_Feliz.Properties.Resources.resources
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\obj\Debug\Parqueo Feliz.csproj.GenerateResource.cache
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\obj\Debug\Parqueo Feliz.csproj.CoreCompileInputs.cache
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\bin\Debug\Parqueo Feliz.exe.config
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\bin\Debug\Parqueo Feliz.exe
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\bin\Debug\Parqueo Feliz.pdb
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\bin\Debug\Oracle.ManagedDataAccess.dll
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\bin\Debug\System.Buffers.dll
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\bin\Debug\System.Formats.Asn1.dll
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\bin\Debug\System.Memory.dll
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\bin\Debug\System.Text.Json.dll
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\bin\Debug\System.ValueTuple.dll
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\bin\Debug\System.Buffers.xml
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\bin\Debug\System.Formats.Asn1.xml
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\bin\Debug\System.Memory.xml
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\bin\Debug\System.Text.Json.xml
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\bin\Debug\System.ValueTuple.xml
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\obj\Debug\Parqueo .BB87E6B6.Up2Date
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\obj\Debug\Parqueo Feliz.exe
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\obj\Debug\Parqueo Feliz.pdb
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\obj\Debug\Parqueo Feliz.exe.config
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\obj\Debug\Parqueo_Feliz.LoginForm.resources
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\obj\Debug\Parqueo_Feliz.MenuPrincipal.resources
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\obj\Debug\Parqueo_Feliz.FormRegistrarEntrada.resources
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\obj\Debug\Parqueo_Feliz.FormRegistrarSalida.resources
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\obj\Debug\Parqueo_Feliz.FormBitacora.resources
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\obj\Debug\Parqueo_Feliz.FormGestionarUsuarios.resources
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\obj\Debug\Parqueo_Feliz.FormReportesDiarios.resources
+C:\Users\rodma\source\repos\Parqueo Feliz\Parqueo Feliz\obj\Debug\Parqueo_Feliz.FormGestionDeTarifas.resources
